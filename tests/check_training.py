@@ -68,7 +68,13 @@ def check_data(dataset, path):
     np.testing.assert_array_equal(encode(patch)[0], [1,11,21,2,12,22,3,13,23,4,14,24])
     splits = []
     for split in ("train", "test"):
-        images = read_images(dataset, path, split, 2)
+        if dataset == "cifar10":
+            # The first two images alone would leave four training shards unchecked.
+            images = read_images(dataset, path, split)
+            assert len(images) == (50000 if split == "train" else 10000)
+            images = images[:2].copy()
+        else:
+            images = read_images(dataset, path, split, 2)
         tokens = encode(images)
         assert tokens.shape == (2, 784 if dataset == "mnist" else 3072)
         if dataset == "cifar10":
