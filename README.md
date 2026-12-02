@@ -5,9 +5,13 @@
 | 实验 | 目标与进度 |
 | --- | --- |
 | PyTorch 实验基线 | 已完成。复评作者权重，训练两组 MNIST 模型，测量逐像素生成吞吐和注意力的长度曲线。 |
-| Jittor 主复现 | 两种注意力、递推生成、MNIST 小模型训练和作者权重对齐已在 CPU 上通过。获卡后复现 Figure 1 的长序列耗时与显存，以及 Table 1 的质量和生成吞吐。 |
-| 两项额外工作 | CIFAR-10 已通过真实图像的编码与训练小跑。4090 实例已校验并读入完整的 50,000 张训练图和 10,000 张测试图。后续按相同训练时长比较生成质量，并在同卡对照 Jittor/PyTorch 的性能。 |
+| Jittor 主复现 | 已在 RTX 4090 上核对前向与梯度，完成作者权重的全测试集复评，并从零训练两种 8 层 MNIST 模型。后续复现 Figure 1 的长度曲线与 Table 1 的生成吞吐。 |
+| 两项额外工作 | 已校验 CIFAR-10 的 50,000 张训练图与 10,000 张测试图，并在 4090 上测量两种 16 层模型的完整训练单步。后续按同一训练时长比较质量，开展同卡性能分析。 |
 | 后续拓展 | 在上述实验完成后，研究有限显存下的前缀状态检查点选择，用实测的存取和恢复耗时修正成本估计。 |
+
+## Jittor GPU 结果
+
+用相同的作者权重评估完整 MNIST 测试集，Softmax 与 Causal Linear 在 Jittor 上分别得到 **0.614203** 和 **0.637494 bits/dim**。四张图的逐像素对照中，Linear 有一个输出超过原容差，所有逐像素损失均在容差内。首轮自训质量、正式尺寸训练耗时、显存和复跑命令见 [4090 实验报告](results/jittor-4090/README.md)。
 
 ## Jittor CPU 结果
 
@@ -34,6 +38,6 @@
 - `baselines/pytorch/` 存放已运行的对照程序，作者模型和算子从固定来源获取。本组代码负责离散似然损失、实验入口与计时。
 - `src/` 包含 Jittor 模型、图像数据接口、RAdam 优化器及训练入口 `python -m src.train`。
 - `tests/` 包含算子、真实数据训练与作者权重的数值验证。`benchmarks/` 包含分进程的注意力前后向长度扫描。
-- `results/` 保存 [PyTorch A30 基线](results/mnist-a30/)与 [Jittor CPU 实测](results/jittor-cpu/)。
+- `results/` 保存 [PyTorch A30 基线](results/mnist-a30/)、[Jittor CPU 对照](results/jittor-cpu/)与 [Jittor 4090 实测](results/jittor-4090/)。
 
 本组代码使用 [MIT 许可证](LICENSE)。作者库沿用其[上游许可证](https://github.com/idiap/fast-transformers/blob/2ad36b97e64cb93862937bd21fcc9568d989561f/LICENSE)，作者 notebook、权重与数据分别由原发布方提供。
