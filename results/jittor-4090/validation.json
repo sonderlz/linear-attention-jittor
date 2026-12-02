@@ -1,0 +1,313 @@
+{
+  "attention": {
+    "environment": {
+      "device": "cuda",
+      "dtype": "float32",
+      "jittor": "1.3.11.0",
+      "python": "3.12.11",
+      "cpu": "Intel(R) Xeon(R) Platinum 8352V CPU @ 2.10GHz",
+      "os": "Linux",
+      "omp_threads": "2",
+      "use_mkl": "0"
+    },
+    "torch": "2.7.1+cpu",
+    "seed": 1229,
+    "batch": 2,
+    "heads": 2,
+    "key_dim": 4,
+    "value_dim": 3,
+    "cases": [
+      {
+        "kind": "full",
+        "length": 1,
+        "max_abs": {
+          "output": 0.0,
+          "dQ": 0.0,
+          "dK": 0.0,
+          "dV": 0.0,
+          "recurrent": 0.0
+        }
+      },
+      {
+        "kind": "full",
+        "length": 17,
+        "max_abs": {
+          "output": 1.7881393432617188e-07,
+          "dQ": 2.384185791015625e-07,
+          "dK": 1.1920928955078125e-07,
+          "dV": 2.384185791015625e-07,
+          "recurrent": 1.1920928955078125e-07,
+          "future_leak": 0.0
+        }
+      },
+      {
+        "kind": "causal-linear",
+        "length": 1,
+        "max_abs": {
+          "output": 2.384185791015625e-07,
+          "dQ": 8.614372148940674e-08,
+          "dK": 6.661253593165384e-08,
+          "dV": 1.1920928955078125e-07,
+          "recurrent": 0.0
+        }
+      },
+      {
+        "kind": "causal-linear",
+        "length": 17,
+        "max_abs": {
+          "output": 1.1920928955078125e-07,
+          "dQ": 1.9729662881218246e-07,
+          "dK": 1.1175870895385742e-07,
+          "dV": 3.5762786865234375e-07,
+          "recurrent": 1.1920928955078125e-07,
+          "future_leak": 0.0
+        }
+      }
+    ]
+  },
+  "training": {
+    "environment": {
+      "device": "cuda",
+      "dtype": "float32",
+      "jittor": "1.3.11.0",
+      "python": "3.12.11",
+      "cpu": "Intel(R) Xeon(R) Platinum 8352V CPU @ 2.10GHz",
+      "os": "Linux",
+      "omp_threads": "2",
+      "use_mkl": "0"
+    },
+    "seed": 1229,
+    "cases": [
+      {
+        "dataset": "mnist",
+        "kind": "full",
+        "tokens_per_image": 784,
+        "train_images": 2,
+        "test_images": 2,
+        "targets_per_image": 192,
+        "eval_targets": 384,
+        "updates": 2,
+        "train_nll": [
+          2.228294610977173,
+          2.227461576461792
+        ],
+        "predictor_weight_delta_after_one": 4.947930574417114e-05,
+        "test_prefix_bpd": 2.969236394800622,
+        "replay_max_abs_parameter_error": 1.8189894035458565e-12,
+        "generated": [
+          160,
+          0,
+          150,
+          79,
+          250,
+          3,
+          255,
+          255
+        ]
+      },
+      {
+        "dataset": "mnist",
+        "kind": "causal-linear",
+        "tokens_per_image": 784,
+        "train_images": 2,
+        "test_images": 2,
+        "targets_per_image": 192,
+        "eval_targets": 384,
+        "updates": 2,
+        "train_nll": [
+          1.8639239072799683,
+          1.8634955883026123
+        ],
+        "predictor_weight_delta_after_one": 4.0493905544281006e-05,
+        "test_prefix_bpd": 2.441263619493266,
+        "replay_max_abs_parameter_error": 9.094947017729282e-13,
+        "generated": [
+          163,
+          74,
+          100,
+          160,
+          203,
+          58,
+          255,
+          159
+        ]
+      },
+      {
+        "dataset": "cifar10",
+        "kind": "full",
+        "tokens_per_image": 3072,
+        "train_images": 2,
+        "test_images": 2,
+        "targets_per_image": 192,
+        "eval_targets": 384,
+        "updates": 2,
+        "train_nll": [
+          6.395289897918701,
+          6.3952250480651855
+        ],
+        "predictor_weight_delta_after_one": 1.1570751667022705e-05,
+        "test_prefix_bpd": 9.276723782514969,
+        "replay_max_abs_parameter_error": 4.547473508864641e-13,
+        "generated": [
+          255,
+          144,
+          0,
+          58,
+          255,
+          19,
+          255,
+          255
+        ]
+      },
+      {
+        "dataset": "cifar10",
+        "kind": "causal-linear",
+        "tokens_per_image": 3072,
+        "train_images": 2,
+        "test_images": 2,
+        "targets_per_image": 192,
+        "eval_targets": 384,
+        "updates": 2,
+        "train_nll": [
+          6.314419269561768,
+          6.314335346221924
+        ],
+        "predictor_weight_delta_after_one": 1.3990327715873718e-05,
+        "test_prefix_bpd": 9.212296630748986,
+        "replay_max_abs_parameter_error": 1.1641532182693481e-10,
+        "generated": [
+          255,
+          71,
+          0,
+          39,
+          219,
+          0,
+          255,
+          255
+        ]
+      }
+    ],
+    "radam_8_step_max_abs": 0.0,
+    "mol_max_abs": {
+      "nll": 2.9155853527029763e-06,
+      "gradient": 1.4213804739315883e-06
+    }
+  },
+  "author_weights_four_images": {
+    "environment": {
+      "device": "cuda",
+      "dtype": "float32",
+      "jittor": "1.3.11.0",
+      "python": "3.12.11",
+      "cpu": "Intel(R) Xeon(R) Platinum 8352V CPU @ 2.10GHz",
+      "os": "Linux",
+      "omp_threads": "2",
+      "use_mkl": "0"
+    },
+    "images": "MNIST test[0:4]",
+    "cases": [
+      {
+        "kind": "full",
+        "weights_sha256": "17c7944afb0b818a4375779274459eb5078cfaff5ab5b4dd2b5b40acd0a2c12e",
+        "logits": {
+          "max_abs": 3.337860107421875e-05,
+          "mean_abs": 7.31586061359378e-07,
+          "p99_abs": 4.76837158203125e-06,
+          "exceed": 0,
+          "count": 93960,
+          "atol": 0.001,
+          "rtol": 0.0001
+        },
+        "recurrent": {
+          "max_abs": 6.67572021484375e-06,
+          "mean_abs": 5.000289164337457e-07,
+          "p99_abs": 2.86102294921875e-06,
+          "exceed": 0,
+          "count": 510,
+          "atol": 0.001,
+          "rtol": 0.0001
+        },
+        "loss": {
+          "max_abs": 0.0001913309097290039,
+          "mean_abs": 1.6697209719247885e-06,
+          "p99_abs": 3.635883331298828e-05,
+          "exceed": 0,
+          "count": 3132,
+          "atol": 0.001,
+          "rtol": 0.0001
+        },
+        "same_logits_loss": {
+          "max_abs": 0.00017213821411132812,
+          "mean_abs": 1.0866369899644018e-06,
+          "p99_abs": 1.974716782569886e-05,
+          "exceed": 0,
+          "count": 3132,
+          "atol": 0.0002,
+          "rtol": 0.0001
+        },
+        "image_mean_nll": {
+          "max_abs": 6.833545938556007e-07,
+          "mean_abs": 2.885849794340145e-07,
+          "p99_abs": 6.708813711783778e-07,
+          "exceed": 0,
+          "count": 4,
+          "atol": 1e-05,
+          "rtol": 1e-05
+        },
+        "jittor_bpd": 0.49331932855043586,
+        "pytorch_bpd": 0.49331959816499255
+      },
+      {
+        "kind": "causal-linear",
+        "weights_sha256": "a2e915d5200e4d51fc636210a9d9a5cfa8d069d3d9f0a4af5da3cb2ea83a1d1b",
+        "logits": {
+          "max_abs": 0.001489877700805664,
+          "mean_abs": 9.31827328455301e-07,
+          "p99_abs": 7.033348083496094e-06,
+          "exceed": 1,
+          "count": 93960,
+          "atol": 0.001,
+          "rtol": 0.0001
+        },
+        "recurrent": {
+          "max_abs": 6.67572021484375e-06,
+          "mean_abs": 5.825769667531929e-07,
+          "p99_abs": 4.76837158203125e-06,
+          "exceed": 0,
+          "count": 510,
+          "atol": 0.001,
+          "rtol": 0.0001
+        },
+        "loss": {
+          "max_abs": 0.0004470348358154297,
+          "mean_abs": 2.6781802075648536e-06,
+          "p99_abs": 5.779683589935317e-05,
+          "exceed": 0,
+          "count": 3132,
+          "atol": 0.001,
+          "rtol": 0.0001
+        },
+        "same_logits_loss": {
+          "max_abs": 0.00014448165893554688,
+          "mean_abs": 1.2676750261349876e-06,
+          "p99_abs": 3.181695938110358e-05,
+          "exceed": 0,
+          "count": 3132,
+          "atol": 0.0002,
+          "rtol": 0.0001
+        },
+        "image_mean_nll": {
+          "max_abs": 1.6592735549991744e-06,
+          "mean_abs": 8.54151754964283e-07,
+          "p99_abs": 1.6515711901715634e-06,
+          "exceed": 0,
+          "count": 4,
+          "atol": 1e-05,
+          "rtol": 1e-05
+        },
+        "jittor_bpd": 0.5322647036995025,
+        "pytorch_bpd": 0.5322645225824075
+      }
+    ]
+  }
+}
