@@ -45,12 +45,14 @@
 
 ## 原始结果
 
-| 模型、种子 | 逐轮指标 | 第 50 轮权重与优化器状态 | 运行日志 |
-| --- | --- | --- | --- |
-| Softmax 1229 | [metrics.json](mnist_full_s1229/metrics.json) | [last.npz](mnist_full_s1229/last.npz) | [mnist-full-s1229.log](mnist_full_s1229/mnist-full-s1229.log) |
-| Softmax 3407 | [metrics.json](mnist_full_s3407/metrics.json) | [last.npz](mnist_full_s3407/last.npz) | [mnist-full-s3407.log](mnist_full_s3407/mnist-full-s3407.log) |
-| Causal Linear 1229 | [metrics.json](mnist_linear_s1229/metrics.json) | [last.npz](mnist_linear_s1229/last.npz) | [mnist-linear-s1229.log](mnist_linear_s1229/mnist-linear-s1229.log) |
-| Causal Linear 3407 | [metrics.json](mnist_linear_s3407/metrics.json) | [last.npz](mnist_linear_s3407/last.npz) | [mnist-linear-s3407.log](mnist_linear_s3407/mnist-linear-s3407.log) |
+[训练曲线、统计脚本与收敛分析](../../analysis/mnist-50epoch-curves/README.md)由 [antisay12](https://github.com/antisay12) 提供。使用下表四份逐轮指标即可复算曲线。四份第 50 轮检查点已单独归档。
+
+| 模型、种子 | 逐轮指标 | 运行日志 |
+| --- | --- | --- |
+| Softmax 1229 | [metrics.json](mnist_full_s1229/metrics.json) | [mnist-full-s1229.log](mnist_full_s1229/mnist-full-s1229.log) |
+| Softmax 3407 | [metrics.json](mnist_full_s3407/metrics.json) | [mnist-full-s3407.log](mnist_full_s3407/mnist-full-s3407.log) |
+| Causal Linear 1229 | [metrics.json](mnist_linear_s1229/metrics.json) | [mnist-linear-s1229.log](mnist_linear_s1229/mnist-linear-s1229.log) |
+| Causal Linear 3407 | [metrics.json](mnist_linear_s3407/metrics.json) | [mnist-linear-s3407.log](mnist_linear_s3407/mnist-linear-s3407.log) |
 
 ## 从仓库根目录复跑
 
