@@ -1,0 +1,67 @@
+nohup: ignoring input
+[38;5;2m[i 1219 22:34:05.447255 76 compiler.py:955] Jittor(1.3.11.0) src: /root/shared-nvme/venv-jittor-2503/lib/python3.12/site-packages/jittor[m
+[38;5;2m[i 1219 22:34:05.452918 76 compiler.py:956] g++ at /usr/bin/g++(12.4.0)[m
+[38;5;2m[i 1219 22:34:05.453057 76 compiler.py:957] cache_path: /root/.cache/jittor/jt1.3.11/g++12.4.0/py3.12.3/Linux-5.15.0-1x9e/AMDEPYC740224-xf1/e95f/default[m
+[38;5;2m[i 1219 22:34:05.507650 76 install_cuda.py:96] cuda_driver_version: [13, 0][m
+[38;5;2m[i 1219 22:34:05.507893 76 install_cuda.py:84] restart /root/shared-nvme/venv-jittor-2503/bin/python ['-u', '-m', 'src.train', '--device', 'cuda', '--dataset', 'mnist', '--data', '/root/shared-nvme/linear-attention-jittor-main/data/mnist', '--attention', 'full', '--batch', '10', '--epochs', '50', '--seed', '1229', '--run-dir', '/root/shared-nvme/linear-attention-jittor-main/runs/cloud/mnist-full-s1229'][m
+[38;5;2m[i 1219 22:34:05.650786 72 compiler.py:955] Jittor(1.3.11.0) src: /root/shared-nvme/venv-jittor-2503/lib/python3.12/site-packages/jittor[m
+[38;5;2m[i 1219 22:34:05.656266 72 compiler.py:956] g++ at /usr/bin/g++(12.4.0)[m
+[38;5;2m[i 1219 22:34:05.656379 72 compiler.py:957] cache_path: /root/.cache/jittor/jt1.3.11/g++12.4.0/py3.12.3/Linux-5.15.0-1x9e/AMDEPYC740224-xf1/e95f/default[m
+[38;5;2m[i 1219 22:34:05.744272 72 install_cuda.py:96] cuda_driver_version: [13, 0][m
+[38;5;2m[i 1219 22:34:05.749906 72 __init__.py:412] Found /root/.cache/jittor/jtcuda/cuda12.2_cudnn8_linux/bin/nvcc(12.2.140) at /root/.cache/jittor/jtcuda/cuda12.2_cudnn8_linux/bin/nvcc.[m
+[38;5;2m[i 1219 22:34:05.754888 72 __init__.py:412] Found addr2line(2.42) at /usr/bin/addr2line.[m
+[38;5;2m[i 1219 22:34:06.099597 72 compiler.py:1012] cuda key:cu12.2.140_sm_89[m
+[38;5;2m[i 1219 22:34:07.215806 72 __init__.py:227] Total mem: 503.72GB, using 16 procs for compiling.[m
+[38;5;2m[i 1219 22:34:08.065936 72 jit_compiler.cc:28] Load cc_path: /usr/bin/g++[m
+[38;5;2m[i 1219 22:34:08.482277 72 init.cc:63] Found cuda archs: [89,][m
+[38;5;2m[i 1219 22:34:11.783380 72 cuda_flags.cc:55] CUDA enabled.[m
+{"epoch": 1, "steps": 6000, "train": {"images": 60000, "targets": 46980000, "bpd": 1.3645519373505024}, "test": {"images": 10000, "targets": 7830000, "bpd": 1.2796279949824279}}
+{"epoch": 2, "steps": 12000, "train": {"images": 60000, "targets": 46980000, "bpd": 1.0955875969130215}, "test": {"images": 10000, "targets": 7830000, "bpd": 1.224858815928699}}
+{"epoch": 3, "steps": 18000, "train": {"images": 60000, "targets": 46980000, "bpd": 1.0205239656700247}, "test": {"images": 10000, "targets": 7830000, "bpd": 1.0754566281568274}}
+{"epoch": 4, "steps": 24000, "train": {"images": 60000, "targets": 46980000, "bpd": 1.0387845689163846}, "test": {"images": 10000, "targets": 7830000, "bpd": 0.9661420640646443}}
+{"epoch": 5, "steps": 30000, "train": {"images": 60000, "targets": 46980000, "bpd": 1.0031518711115166}, "test": {"images": 10000, "targets": 7830000, "bpd": 0.9395082501815961}}
+{"epoch": 6, "steps": 36000, "train": {"images": 60000, "targets": 46980000, "bpd": 1.0143269075882138}, "test": {"images": 10000, "targets": 7830000, "bpd": 1.065369598458663}}
+{"epoch": 7, "steps": 42000, "train": {"images": 60000, "targets": 46980000, "bpd": 0.9945368964079897}, "test": {"images": 10000, "targets": 7830000, "bpd": 0.9319666139351354}}
+{"epoch": 8, "steps": 48000, "train": {"images": 60000, "targets": 46980000, "bpd": 1.0027736202442579}, "test": {"images": 10000, "targets": 7830000, "bpd": 0.9506966992985963}}
+{"epoch": 9, "steps": 54000, "train": {"images": 60000, "targets": 46980000, "bpd": 0.9685309578759349}, "test": {"images": 10000, "targets": 7830000, "bpd": 0.9293795462064183}}
+{"epoch": 10, "steps": 60000, "train": {"images": 60000, "targets": 46980000, "bpd": 1.0040651473290547}, "test": {"images": 10000, "targets": 7830000, "bpd": 0.918437829376743}}
+{"epoch": 11, "steps": 66000, "train": {"images": 60000, "targets": 46980000, "bpd": 0.9921751956908679}, "test": {"images": 10000, "targets": 7830000, "bpd": 0.911258236947297}}
+{"epoch": 12, "steps": 72000, "train": {"images": 60000, "targets": 46980000, "bpd": 0.9588920454777622}, "test": {"images": 10000, "targets": 7830000, "bpd": 0.9071287754050291}}
+{"epoch": 13, "steps": 78000, "train": {"images": 60000, "targets": 46980000, "bpd": 0.9595391297215152}, "test": {"images": 10000, "targets": 7830000, "bpd": 0.9104810772730292}}
+{"epoch": 14, "steps": 84000, "train": {"images": 60000, "targets": 46980000, "bpd": 0.9433444343528792}, "test": {"images": 10000, "targets": 7830000, "bpd": 0.9490373364725581}}
+{"epoch": 15, "steps": 90000, "train": {"images": 60000, "targets": 46980000, "bpd": 0.9405306939489453}, "test": {"images": 10000, "targets": 7830000, "bpd": 0.9139735468932916}}
+{"epoch": 16, "steps": 96000, "train": {"images": 60000, "targets": 46980000, "bpd": 0.9306502624947178}, "test": {"images": 10000, "targets": 7830000, "bpd": 0.8855558970097169}}
+{"epoch": 17, "steps": 102000, "train": {"images": 60000, "targets": 46980000, "bpd": 0.9448944183555859}, "test": {"images": 10000, "targets": 7830000, "bpd": 0.8975722719408362}}
+{"epoch": 18, "steps": 108000, "train": {"images": 60000, "targets": 46980000, "bpd": 0.9518228721803709}, "test": {"images": 10000, "targets": 7830000, "bpd": 1.0024305841934587}}
+{"epoch": 19, "steps": 114000, "train": {"images": 60000, "targets": 46980000, "bpd": 0.9421669759866433}, "test": {"images": 10000, "targets": 7830000, "bpd": 0.8911943604290223}}
+{"epoch": 20, "steps": 120000, "train": {"images": 60000, "targets": 46980000, "bpd": 0.9329847712498901}, "test": {"images": 10000, "targets": 7830000, "bpd": 0.9425362923050281}}
+{"epoch": 21, "steps": 126000, "train": {"images": 60000, "targets": 46980000, "bpd": 0.9251254273894004}, "test": {"images": 10000, "targets": 7830000, "bpd": 0.8920357561393353}}
+{"epoch": 22, "steps": 132000, "train": {"images": 60000, "targets": 46980000, "bpd": 0.9167488758750642}, "test": {"images": 10000, "targets": 7830000, "bpd": 0.9005033670140202}}
+{"epoch": 23, "steps": 138000, "train": {"images": 60000, "targets": 46980000, "bpd": 0.9305046845480545}, "test": {"images": 10000, "targets": 7830000, "bpd": 0.8690248449808164}}
+{"epoch": 24, "steps": 144000, "train": {"images": 60000, "targets": 46980000, "bpd": 0.8951936012584312}, "test": {"images": 10000, "targets": 7830000, "bpd": 0.899043828981206}}
+{"epoch": 25, "steps": 150000, "train": {"images": 60000, "targets": 46980000, "bpd": 0.9049496906821076}, "test": {"images": 10000, "targets": 7830000, "bpd": 0.8637392671303846}}
+{"epoch": 26, "steps": 156000, "train": {"images": 60000, "targets": 46980000, "bpd": 0.9050506824776662}, "test": {"images": 10000, "targets": 7830000, "bpd": 0.8702641001101646}}
+{"epoch": 27, "steps": 162000, "train": {"images": 60000, "targets": 46980000, "bpd": 0.9073608398295078}, "test": {"images": 10000, "targets": 7830000, "bpd": 0.8624018096064241}}
+{"epoch": 28, "steps": 168000, "train": {"images": 60000, "targets": 46980000, "bpd": 0.9140198980020191}, "test": {"images": 10000, "targets": 7830000, "bpd": 0.8639348389646354}}
+{"epoch": 29, "steps": 174000, "train": {"images": 60000, "targets": 46980000, "bpd": 0.9047194315666811}, "test": {"images": 10000, "targets": 7830000, "bpd": 0.8623671646043167}}
+{"epoch": 30, "steps": 180000, "train": {"images": 60000, "targets": 46980000, "bpd": 0.9085418240407327}, "test": {"images": 10000, "targets": 7830000, "bpd": 0.8598566929178014}}
+{"epoch": 31, "steps": 186000, "train": {"images": 60000, "targets": 46980000, "bpd": 0.9067385406576713}, "test": {"images": 10000, "targets": 7830000, "bpd": 0.8536697653450526}}
+{"epoch": 32, "steps": 192000, "train": {"images": 60000, "targets": 46980000, "bpd": 0.9013238770652211}, "test": {"images": 10000, "targets": 7830000, "bpd": 0.8816917239948715}}
+{"epoch": 33, "steps": 198000, "train": {"images": 60000, "targets": 46980000, "bpd": 0.8959835711607717}, "test": {"images": 10000, "targets": 7830000, "bpd": 0.848105386548294}}
+{"epoch": 34, "steps": 204000, "train": {"images": 60000, "targets": 46980000, "bpd": 0.8964414608589506}, "test": {"images": 10000, "targets": 7830000, "bpd": 0.8614328594804501}}
+{"epoch": 35, "steps": 210000, "train": {"images": 60000, "targets": 46980000, "bpd": 0.9016145017972969}, "test": {"images": 10000, "targets": 7830000, "bpd": 0.8642429961025903}}
+{"epoch": 36, "steps": 216000, "train": {"images": 60000, "targets": 46980000, "bpd": 0.9048401907543261}, "test": {"images": 10000, "targets": 7830000, "bpd": 0.8538585850974348}}
+{"epoch": 37, "steps": 222000, "train": {"images": 60000, "targets": 46980000, "bpd": 0.8901863317243546}, "test": {"images": 10000, "targets": 7830000, "bpd": 1.0321789445496177}}
+{"epoch": 38, "steps": 228000, "train": {"images": 60000, "targets": 46980000, "bpd": 0.9022697168075072}, "test": {"images": 10000, "targets": 7830000, "bpd": 0.8786002489513781}}
+{"epoch": 39, "steps": 234000, "train": {"images": 60000, "targets": 46980000, "bpd": 0.8905229329367826}, "test": {"images": 10000, "targets": 7830000, "bpd": 0.8413056536186656}}
+{"epoch": 40, "steps": 240000, "train": {"images": 60000, "targets": 46980000, "bpd": 0.8806257583337247}, "test": {"images": 10000, "targets": 7830000, "bpd": 0.8466590939313187}}
+{"epoch": 41, "steps": 246000, "train": {"images": 60000, "targets": 46980000, "bpd": 0.8992963575424854}, "test": {"images": 10000, "targets": 7830000, "bpd": 0.8394836292144804}}
+{"epoch": 42, "steps": 252000, "train": {"images": 60000, "targets": 46980000, "bpd": 0.8914469824628725}, "test": {"images": 10000, "targets": 7830000, "bpd": 0.9507499415586634}}
+{"epoch": 43, "steps": 258000, "train": {"images": 60000, "targets": 46980000, "bpd": 0.8688214661661123}, "test": {"images": 10000, "targets": 7830000, "bpd": 0.8355178421421817}}
+{"epoch": 44, "steps": 264000, "train": {"images": 60000, "targets": 46980000, "bpd": 0.8721831731060212}, "test": {"images": 10000, "targets": 7830000, "bpd": 0.8878396489980923}}
+{"epoch": 45, "steps": 270000, "train": {"images": 60000, "targets": 46980000, "bpd": 0.8856479416085108}, "test": {"images": 10000, "targets": 7830000, "bpd": 0.8282912552814048}}
+{"epoch": 46, "steps": 276000, "train": {"images": 60000, "targets": 46980000, "bpd": 0.8742086224807545}, "test": {"images": 10000, "targets": 7830000, "bpd": 0.8301614878844794}}
+{"epoch": 47, "steps": 282000, "train": {"images": 60000, "targets": 46980000, "bpd": 0.8749771603780968}, "test": {"images": 10000, "targets": 7830000, "bpd": 0.821226737604534}}
+{"epoch": 48, "steps": 288000, "train": {"images": 60000, "targets": 46980000, "bpd": 0.8870621201344008}, "test": {"images": 10000, "targets": 7830000, "bpd": 0.830328115167577}}
+{"epoch": 49, "steps": 294000, "train": {"images": 60000, "targets": 46980000, "bpd": 0.8799010224755864}, "test": {"images": 10000, "targets": 7830000, "bpd": 0.834023087393933}}
+{"epoch": 50, "steps": 300000, "train": {"images": 60000, "targets": 46980000, "bpd": 0.8736310108294639}, "test": {"images": 10000, "targets": 7830000, "bpd": 0.8642149614686471}}
