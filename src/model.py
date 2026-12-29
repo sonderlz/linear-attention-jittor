@@ -28,6 +28,7 @@ class Position(nn.Module):
 class MultiHead(nn.Module):
     def __init__(self, width, heads, kind, attention_dropout):
         self.kind = kind
+        self.kernel = "original"
         self.heads = heads
         self.query_projection = nn.Linear(width, width)
         self.key_projection = nn.Linear(width, width)
@@ -42,8 +43,11 @@ class MultiHead(nn.Module):
                    (self.query_projection, self.key_projection, self.value_projection))
         if incremental:
             y, state = step(self.kind, q[:, 0], k[:, 0], v[:, 0], state)
-        else:
+        elif self.kernel == "original":
             y = attention(self.kind, q, k, v, self.dropout)
+        else:
+            from .kernels import linear
+            y = linear(self.kernel, q, k, v)
         return self.out_projection(y.reshape(x.shape)), state
 
 
@@ -83,13 +87,21 @@ class Encoder(nn.Module):
 
 class Generator(nn.Module):
     def __init__(self, attention_type, d_model=256, sequence_length=783, mixtures=10,
-                 n_layers=8, n_heads=8, d_query=32, dropout=0.1, attention_dropout=0.1):
+                 n_layers=8, n_heads=8, d_query=32, dropout=0.1, attention_dropout=0.1,
+                 kernel="original"):
+        if kernel not in ("original", "stream", "tile128", "tile512"):
+            raise ValueError(kernel)
+        if kernel != "original" and (attention_type != "causal-linear" or d_query != 32):
+            raise ValueError("Custom CUDA kernels require causal-linear attention with width 32")
         if d_model != n_heads * d_query or d_model % 4:
             raise ValueError("Expected width = heads * key dimension and a multiple of four")
         self.pos_embedding = Position(sequence_length, d_model // 2)
         self.value_embedding = nn.Embedding(256, d_model // 2)
         self.transformer = Encoder(n_layers, d_model, n_heads, attention_type,
                                    dropout, attention_dropout)
+        if kernel != "original":
+            for layer in self.transformer.layers:
+                layer.attention.kernel = kernel
         self.predictor = nn.Linear(d_model, 3 * mixtures)
 
     def execute(self, tokens):
