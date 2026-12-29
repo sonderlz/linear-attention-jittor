@@ -1,21 +1,34 @@
 # 用 Jittor 复现因果线性注意力
 
-当生成一张图需要逐个预测 784 个像素时，模型如何利用已经生成的前缀？本项目复现 ICML 2020 论文 *Transformers are RNNs*，用 Jittor 比较 Softmax 注意力与维护固定大小状态的因果线性注意力在生成质量、耗时和显存上的差异。[论文](https://proceedings.mlr.press/v119/katharopoulos20a.html) · [作者实现](https://github.com/idiap/fast-transformers)
+[MNIST 复现及生成](results/mnist-4090/README.md) · [50 轮收敛分析](analysis/mnist-50epoch-curves/README.md) · [性能分析与优化](results/profiling/README.md) · [复核与复跑](docs/reproduce.md) · [作者实现](https://github.com/idiap/fast-transformers)
 
-| 实验 | 目标与进度 |
-| --- | --- |
-| PyTorch 实验基线 | 已完成。复评作者权重，训练两组 MNIST 模型，测量逐像素生成吞吐和注意力的长度曲线。 |
-| Jittor 主复现 | 已在 RTX 4090 上核对前向与梯度，完成作者权重的全测试集复评，并从零训练两种 8 层 MNIST 模型。后续复现 Figure 1 的长度曲线与 Table 1 的生成吞吐。 |
-| 两项额外工作 | 已校验 CIFAR-10 的 50,000 张训练图与 10,000 张测试图，并在 4090 上测量两种 16 层模型的完整训练单步。后续按同一训练时长比较质量，开展同卡性能分析。 |
-| 后续拓展 | 在上述实验完成后，研究有限显存下的前缀状态检查点选择，用实测的存取和恢复耗时修正成本估计。 |
+本项目复现 [Transformers are RNNs: Fast Autoregressive Transformers with Linear Attention](https://proceedings.mlr.press/v119/katharopoulos20a.html)。我们用 Jittor 实现因果线性注意力的训练和递推生成，在 MNIST 上与 Softmax 注意力比较，并分析序列长度、批量和算子实现对实际速度的影响。
 
-## Jittor GPU 结果
+## MNIST 复现
 
-用相同的作者权重评估完整 MNIST 测试集，Softmax 与 Causal Linear 在 Jittor 上分别得到 **0.614203** 和 **0.637494 bits/dim**。四张图的逐像素对照中，Linear 有一个输出超过原容差，所有逐像素损失均在容差内。首轮自训质量、正式尺寸训练耗时、显存和复跑命令见 [4090 实验报告](results/jittor-4090/README.md)。
+每预测一个像素，Softmax 需要访问过去的键和值，Linear 只更新一组固定大小的状态。这样能快多少？在 RTX 4090 上，用 20 轮权重逐张生成 MNIST 图像时，Linear 比使用 KV 缓存的 Softmax 略慢。批量增至 500 后，两者的吞吐分别达到 145.35 和 29.85 图/秒，Linear 的吞吐是后者的 4.87 倍。
 
-## Jittor CPU 结果
+| MNIST 测试 bpd ↓ | Softmax | Linear |
+|---|---:|---:|
+| 原论文，250 轮 | 0.621 | 0.644 |
+| 作者权重，Jittor 复评 | 0.6142 | 0.6375 |
+| 本组从零训练，20 轮 | 0.9031 | 0.9211 |
+| 本组独立训练，50 轮 | 0.8486 | 0.8823 |
 
-用作者发布的两份 8 层权重逐位置核对 MNIST 测试集前 4 张图，共 3,132 个预测目标。Softmax 和 Causal Linear 的 Jittor 平均 bits/dim 分别与作者 PyTorch 实现相差 4.80 × 10⁻⁷ 和 5.85 × 10⁻⁷。独立算子检查覆盖前向、Q/K/V 梯度、因果掩码与递推状态。两种注意力在 MNIST、CIFAR-10 上均已跑通短前缀训练、评估和恢复。[CPU 实验报告、原始结果与复跑命令](results/jittor-cpu/README.md)
+两组自训在不同的 RTX 4090 环境中独立进行，均取两个种子的末轮均值。20 轮是开题时确定的等轮数对照。50 轮组用于观察延长训练后的表现。两组末轮均为 Softmax 的测试 bpd 更低，两个模型的 bpd 仍高于论文报告值。
+
+[MNIST 综合结果](results/mnist-4090/README.md)汇总 8 次训练的逐轮指标、两组权重的复评、生成样例和吞吐。原始数据见 [20 轮训练记录](results/jittor-4090-20epoch/)与 [50 轮训练记录](results/jittor-4090-50epoch/README.md)。
+
+## 性能分析与优化
+
+训练时，序列长度同样影响两种方法的表现。在长度 8,192 上，原始 Linear 注意力前后向只需 Softmax 约四分之一的时间。在较短的 MNIST 上，原始 Linear 的完整训练步反而更慢。针对外积和前缀和带来的开销，我们实现了流式和分块两种 CUDA 算子。流式实现将 MNIST 的每步用时从 96.17 ms 缩短至 36.02 ms，低于 Softmax 的 72.40 ms。
+
+[性能实验](results/profiling/README.md)列出论文 Figure 1 的长度扫描、算子耗时与梯度核对、MNIST 与 CIFAR-10 训练步以及同卡同权重的框架对照。
+
+## 移植验证
+
+- [Jittor CPU 检查](results/jittor-cpu/README.md)覆盖注意力前向与梯度、因果掩码、递推状态、作者权重逐位置对照及短前缀训练与恢复。
+- [Jittor GPU 检查](results/jittor-4090/README.md)包含作者权重的全测试集复评、首轮自训及正式尺寸训练步。四张图的逐像素对照中，Linear 有一个输出超过原容差，所有逐像素损失均在容差内。
 
 ## PyTorch 基线
 
@@ -33,11 +46,11 @@
 
 长度扫描中，序列长 8,192 时，Full 和 Linear 的前后向耗时分别为 99.365 和 11.506 毫秒/序列。Full 从 16,384 起超过本次显存预算，Linear 完成了 65,536。逐轮数据保留了全部结果，包括 Full 在种子 1229 第 4 轮的波动。
 
-## 目录
+## 代码与复跑
 
-- `baselines/pytorch/` 存放已运行的对照程序，作者模型和算子从固定来源获取。本组代码负责离散似然损失、实验入口与计时。
-- `src/` 包含 Jittor 模型、图像数据接口、RAdam 优化器及训练入口 `python -m src.train`。
-- `tests/` 包含算子、真实数据训练与作者权重的数值验证。`benchmarks/` 包含分进程的注意力前后向长度扫描。
-- `results/` 保存 [PyTorch A30 基线](results/mnist-a30/)、[Jittor CPU 对照](results/jittor-cpu/)与 [Jittor 4090 实测](results/jittor-4090/)。
+- [复核与复跑命令](docs/reproduce.md)包含无需 GPU 的记录校验、MNIST 训练与生成、长度扫描及同卡测速。
+- [src/](src/) 包含 Jittor 模型、注意力、CUDA 算子、图像数据接口、RAdam 和训练入口。
+- [benchmarks/](benchmarks/) 包含 MNIST 复评与采样、注意力长度扫描、训练和生成计时。[tests/](tests/) 包含模型、算子和归档结果的检查。
+- [baselines/pytorch/](baselines/pytorch/) 包含 PyTorch 对照程序，作者模型和算子从固定版本获取。[results/](results/) 保存实验记录，[analysis/](analysis/) 保存曲线及统计脚本。
 
 本组代码使用 [MIT 许可证](LICENSE)。作者库沿用其[上游许可证](https://github.com/idiap/fast-transformers/blob/2ad36b97e64cb93862937bd21fcc9568d989561f/LICENSE)，作者 notebook、权重与数据分别由原发布方提供。
