@@ -1,0 +1,874 @@
+{
+  "runs": [
+    {
+      "env": {
+        "device": "cuda",
+        "dtype": "float32",
+        "jittor": "1.3.11.0",
+        "python": "3.12.11",
+        "cpu": "Intel(R) Xeon(R) Platinum 8352V CPU @ 2.10GHz",
+        "os": "Linux",
+        "omp_threads": "2",
+        "use_mkl": "0"
+      },
+      "sha256": "49db52ebb726bedf714c26eb61e5e30583e471692fe8313e633ed96619201db7",
+      "ds": "cifar10",
+      "impl": "jt",
+      "variant": "full",
+      "action": "gen",
+      "rep": 1,
+      "batch": 1,
+      "length": 3071,
+      "warm": {
+        "seconds": 26.913047064095736,
+        "model_to_host": 26.38425227254629,
+        "sampler": 0.5255860066972673
+      },
+      "trials": [
+        {
+          "seconds": 28.07736536487937,
+          "model_to_host": 27.529081230983138,
+          "sampler": 0.5449777855537832
+        },
+        {
+          "seconds": 27.37756192870438,
+          "model_to_host": 26.842451573815197,
+          "sampler": 0.5318395998328924
+        },
+        {
+          "seconds": 27.859049939084798,
+          "model_to_host": 27.314999999012798,
+          "sampler": 0.5406939312815666
+        }
+      ],
+      "images_s": 0.03589497855047282
+    },
+    {
+      "env": {
+        "device": "cuda",
+        "dtype": "float32",
+        "jittor": "1.3.11.0",
+        "python": "3.12.11",
+        "cpu": "Intel(R) Xeon(R) Platinum 8352V CPU @ 2.10GHz",
+        "os": "Linux",
+        "omp_threads": "2",
+        "use_mkl": "0"
+      },
+      "sha256": "49db52ebb726bedf714c26eb61e5e30583e471692fe8313e633ed96619201db7",
+      "ds": "cifar10",
+      "impl": "jt",
+      "variant": "full",
+      "action": "gen",
+      "rep": 16,
+      "batch": 16,
+      "length": 3071,
+      "warm": {
+        "seconds": 32.6815657960251,
+        "model_to_host": 32.23897618521005,
+        "sampler": 0.43957137782126665
+      },
+      "trials": [
+        {
+          "seconds": 32.075952757149935,
+          "model_to_host": 31.602214792277664,
+          "sampler": 0.4707009829580784
+        },
+        {
+          "seconds": 32.68620654754341,
+          "model_to_host": 32.20045818714425,
+          "sampler": 0.4827121077105403
+        },
+        {
+          "seconds": 32.83740663807839,
+          "model_to_host": 32.34362094523385,
+          "sampler": 0.49064498068764806
+        }
+      ],
+      "images_s": 0.48950311736932073
+    },
+    {
+      "env": {
+        "device": "cuda",
+        "dtype": "float32",
+        "jittor": "1.3.11.0",
+        "python": "3.12.11",
+        "cpu": "Intel(R) Xeon(R) Platinum 8352V CPU @ 2.10GHz",
+        "os": "Linux",
+        "omp_threads": "2",
+        "use_mkl": "0"
+      },
+      "sha256": "315e2166d2adb94821f7a1f3d32213bb19f29da2fee1bdd898b2599e60d3ca1b",
+      "ds": "cifar10",
+      "impl": "jt",
+      "variant": "stream",
+      "action": "gen",
+      "rep": 1,
+      "batch": 1,
+      "length": 3071,
+      "warm": {
+        "seconds": 27.383857019711286,
+        "model_to_host": 26.873990963678807,
+        "sampler": 0.5066585503518581
+      },
+      "trials": [
+        {
+          "seconds": 25.298209774307907,
+          "model_to_host": 24.82118134573102,
+          "sampler": 0.4742787517607212
+        },
+        {
+          "seconds": 25.65696395235136,
+          "model_to_host": 25.177716026082635,
+          "sampler": 0.4763754541054368
+        },
+        {
+          "seconds": 26.661758435424417,
+          "model_to_host": 26.166300182696432,
+          "sampler": 0.4925739308819175
+        }
+      ],
+      "images_s": 0.038975772887904526
+    },
+    {
+      "env": {
+        "device": "cuda",
+        "dtype": "float32",
+        "jittor": "1.3.11.0",
+        "python": "3.12.11",
+        "cpu": "Intel(R) Xeon(R) Platinum 8352V CPU @ 2.10GHz",
+        "os": "Linux",
+        "omp_threads": "2",
+        "use_mkl": "0"
+      },
+      "sha256": "315e2166d2adb94821f7a1f3d32213bb19f29da2fee1bdd898b2599e60d3ca1b",
+      "ds": "cifar10",
+      "impl": "jt",
+      "variant": "stream",
+      "action": "gen",
+      "rep": 16,
+      "batch": 16,
+      "length": 3071,
+      "warm": {
+        "seconds": 24.266094224061817,
+        "model_to_host": 23.828758996911347,
+        "sampler": 0.43361292453482747
+      },
+      "trials": [
+        {
+          "seconds": 24.654262150637805,
+          "model_to_host": 24.20054434100166,
+          "sampler": 0.4498982229270041
+        },
+        {
+          "seconds": 23.726517758797854,
+          "model_to_host": 23.29264009092003,
+          "sampler": 0.42988148238509893
+        },
+        {
+          "seconds": 24.704469391144812,
+          "model_to_host": 24.24933418026194,
+          "sampler": 0.4515311950817704
+        }
+      ],
+      "images_s": 0.6489750089554426
+    },
+    {
+      "env": {
+        "device": "cuda",
+        "dtype": "float32",
+        "jittor": "1.3.11.0",
+        "python": "3.12.11",
+        "cpu": "Intel(R) Xeon(R) Platinum 8352V CPU @ 2.10GHz",
+        "os": "Linux",
+        "omp_threads": "2",
+        "use_mkl": "0"
+      },
+      "sha256": "80a1e432884ccf4ad978cca42a6067435bde4a6ddf032e20cc742ad317e1476a",
+      "ds": "mnist",
+      "impl": "jt",
+      "variant": "full",
+      "action": "gen",
+      "rep": 1,
+      "batch": 1,
+      "length": 783,
+      "warm": {
+        "seconds": 3.7149882870726287,
+        "model_to_host": 3.58928958280012,
+        "sampler": 0.12491632252931595
+      },
+      "trials": [
+        {
+          "seconds": 3.6851727068424225,
+          "model_to_host": 3.4778564712032676,
+          "sampler": 0.20646766433492303
+        },
+        {
+          "seconds": 3.629328642040491,
+          "model_to_host": 3.411083774641156,
+          "sampler": 0.2174125206656754
+        },
+        {
+          "seconds": 3.3456649500876665,
+          "model_to_host": 3.143270482774824,
+          "sampler": 0.20161527348682284
+        }
+      ],
+      "images_s": 0.2755330527019392
+    },
+    {
+      "env": {
+        "device": "cuda",
+        "dtype": "float32",
+        "jittor": "1.3.11.0",
+        "python": "3.12.11",
+        "cpu": "Intel(R) Xeon(R) Platinum 8352V CPU @ 2.10GHz",
+        "os": "Linux",
+        "omp_threads": "2",
+        "use_mkl": "0"
+      },
+      "sha256": "80a1e432884ccf4ad978cca42a6067435bde4a6ddf032e20cc742ad317e1476a",
+      "ds": "mnist",
+      "impl": "jt",
+      "variant": "full",
+      "action": "gen",
+      "rep": 10,
+      "batch": 10,
+      "length": 783,
+      "warm": {
+        "seconds": 3.719827934168279,
+        "model_to_host": 3.600489871110767,
+        "sampler": 0.11847543297335505
+      },
+      "trials": [
+        {
+          "seconds": 3.463644339237362,
+          "model_to_host": 3.3462273203767836,
+          "sampler": 0.11656682286411524
+        },
+        {
+          "seconds": 3.454000795725733,
+          "model_to_host": 3.3334266506135464,
+          "sampler": 0.11974894162267447
+        },
+        {
+          "seconds": 3.1946176839992404,
+          "model_to_host": 3.085856145247817,
+          "sampler": 0.10800439771264791
+        }
+      ],
+      "images_s": 2.8951933110075796
+    },
+    {
+      "env": {
+        "device": "cuda",
+        "dtype": "float32",
+        "jittor": "1.3.11.0",
+        "python": "3.12.11",
+        "cpu": "Intel(R) Xeon(R) Platinum 8352V CPU @ 2.10GHz",
+        "os": "Linux",
+        "omp_threads": "2",
+        "use_mkl": "0"
+      },
+      "sha256": "80a1e432884ccf4ad978cca42a6067435bde4a6ddf032e20cc742ad317e1476a",
+      "ds": "mnist",
+      "impl": "jt",
+      "variant": "full",
+      "action": "gen",
+      "rep": 128,
+      "batch": 128,
+      "length": 783,
+      "warm": {
+        "seconds": 7.440282627940178,
+        "model_to_host": 7.300187858752906,
+        "sampler": 0.1391523270867765
+      },
+      "trials": [
+        {
+          "seconds": 6.197553961072117,
+          "model_to_host": 6.054328555706888,
+          "sampler": 0.1423286679200828
+        },
+        {
+          "seconds": 6.2016247138381,
+          "model_to_host": 6.060458439402282,
+          "sampler": 0.14025837229564786
+        },
+        {
+          "seconds": 5.9363875589333475,
+          "model_to_host": 5.809831286314875,
+          "sampler": 0.12572991801425815
+        }
+      ],
+      "images_s": 20.65330948370754
+    },
+    {
+      "env": {
+        "device": "cuda",
+        "dtype": "float32",
+        "jittor": "1.3.11.0",
+        "python": "3.12.11",
+        "cpu": "Intel(R) Xeon(R) Platinum 8352V CPU @ 2.10GHz",
+        "os": "Linux",
+        "omp_threads": "2",
+        "use_mkl": "0"
+      },
+      "sha256": "7346141813460ac2c75890ffd80caa49eacb579454b7995e829ed6e0d8d217a7",
+      "ds": "mnist",
+      "impl": "jt",
+      "variant": "stream",
+      "action": "gen",
+      "rep": 1,
+      "batch": 1,
+      "length": 783,
+      "warm": {
+        "seconds": 3.8860266152769327,
+        "model_to_host": 3.6295343660749495,
+        "sampler": 0.2554448423907161
+      },
+      "trials": [
+        {
+          "seconds": 3.8983755810186267,
+          "model_to_host": 3.6406865920871496,
+          "sampler": 0.256668025162071
+        },
+        {
+          "seconds": 3.70179018098861,
+          "model_to_host": 3.4541363762691617,
+          "sampler": 0.24665128532797098
+        },
+        {
+          "seconds": 3.5003276681527495,
+          "model_to_host": 3.265699651557952,
+          "sampler": 0.23368667159229517
+        }
+      ],
+      "images_s": 0.2701395679138512
+    },
+    {
+      "env": {
+        "device": "cuda",
+        "dtype": "float32",
+        "jittor": "1.3.11.0",
+        "python": "3.12.11",
+        "cpu": "Intel(R) Xeon(R) Platinum 8352V CPU @ 2.10GHz",
+        "os": "Linux",
+        "omp_threads": "2",
+        "use_mkl": "0"
+      },
+      "sha256": "7346141813460ac2c75890ffd80caa49eacb579454b7995e829ed6e0d8d217a7",
+      "ds": "mnist",
+      "impl": "jt",
+      "variant": "stream",
+      "action": "gen",
+      "rep": 10,
+      "batch": 10,
+      "length": 783,
+      "warm": {
+        "seconds": 3.11918651079759,
+        "model_to_host": 3.017593499738723,
+        "sampler": 0.10086524626240134
+      },
+      "trials": [
+        {
+          "seconds": 3.0515839620493352,
+          "model_to_host": 2.942633776459843,
+          "sampler": 0.10818811459466815
+        },
+        {
+          "seconds": 3.1876447196118534,
+          "model_to_host": 3.071437105536461,
+          "sampler": 0.1154145379550755
+        },
+        {
+          "seconds": 3.199804116040468,
+          "model_to_host": 3.0865613310597837,
+          "sampler": 0.11246446100994945
+        }
+      ],
+      "images_s": 3.1371124700552135
+    },
+    {
+      "env": {
+        "device": "cuda",
+        "dtype": "float32",
+        "jittor": "1.3.11.0",
+        "python": "3.12.11",
+        "cpu": "Intel(R) Xeon(R) Platinum 8352V CPU @ 2.10GHz",
+        "os": "Linux",
+        "omp_threads": "2",
+        "use_mkl": "0"
+      },
+      "sha256": "7346141813460ac2c75890ffd80caa49eacb579454b7995e829ed6e0d8d217a7",
+      "ds": "mnist",
+      "impl": "jt",
+      "variant": "stream",
+      "action": "gen",
+      "rep": 128,
+      "batch": 128,
+      "length": 783,
+      "warm": {
+        "seconds": 3.267925227060914,
+        "model_to_host": 3.1408625720068812,
+        "sampler": 0.12631581956520677
+      },
+      "trials": [
+        {
+          "seconds": 3.038925461936742,
+          "model_to_host": 2.9157058149576187,
+          "sampler": 0.12249467149376869
+        },
+        {
+          "seconds": 3.0336211510002613,
+          "model_to_host": 2.910608329344541,
+          "sampler": 0.12230049259960651
+        },
+        {
+          "seconds": 3.3667828789912164,
+          "model_to_host": 3.2301120501942933,
+          "sampler": 0.13589762430638075
+        }
+      ],
+      "images_s": 42.12015121898519
+    },
+    {
+      "env": {
+        "torch": "2.7.1+cu126",
+        "cuda": "12.6",
+        "device": "NVIDIA GeForce RTX 4090",
+        "source": {
+          "commit": "2ad36b97e64cb93862937bd21fcc9568d989561f",
+          "verified_source_files": 157,
+          "notebook_sha256": "f55d410adc3b38105fc1400d204c8059931b7c9cf6c6d3fcf984ab28bd78e503",
+          "core_changes": []
+        }
+      },
+      "sha256": "49db52ebb726bedf714c26eb61e5e30583e471692fe8313e633ed96619201db7",
+      "ds": "cifar10",
+      "impl": "torch",
+      "variant": "full",
+      "action": "gen",
+      "rep": 1,
+      "batch": 1,
+      "length": 3071,
+      "warm": {
+        "seconds": 22.9930035257712,
+        "model_to_host": 22.59224935946986,
+        "sampler": 0.3978853733278811
+      },
+      "trials": [
+        {
+          "seconds": 22.479746074881405,
+          "model_to_host": 22.086517323739827,
+          "sampler": 0.39042561082169414
+        },
+        {
+          "seconds": 22.630429876968265,
+          "model_to_host": 22.235733889508992,
+          "sampler": 0.39194211829453707
+        },
+        {
+          "seconds": 21.671892198733985,
+          "model_to_host": 21.2909324769862,
+          "sampler": 0.3782244469039142
+        }
+      ],
+      "images_s": 0.04448448824417051
+    },
+    {
+      "env": {
+        "torch": "2.7.1+cu126",
+        "cuda": "12.6",
+        "device": "NVIDIA GeForce RTX 4090",
+        "source": {
+          "commit": "2ad36b97e64cb93862937bd21fcc9568d989561f",
+          "verified_source_files": 157,
+          "notebook_sha256": "f55d410adc3b38105fc1400d204c8059931b7c9cf6c6d3fcf984ab28bd78e503",
+          "core_changes": []
+        }
+      },
+      "sha256": "49db52ebb726bedf714c26eb61e5e30583e471692fe8313e633ed96619201db7",
+      "ds": "cifar10",
+      "impl": "torch",
+      "variant": "full",
+      "action": "gen",
+      "rep": 16,
+      "batch": 16,
+      "length": 3071,
+      "warm": {
+        "seconds": 22.51755927922204,
+        "model_to_host": 22.142542297486216,
+        "sampler": 0.3719094996340573
+      },
+      "trials": [
+        {
+          "seconds": 21.557621203828603,
+          "model_to_host": 21.200061068870127,
+          "sampler": 0.3545075389556587
+        },
+        {
+          "seconds": 22.358700315933675,
+          "model_to_host": 21.990163078531623,
+          "sampler": 0.36533218109980226
+        },
+        {
+          "seconds": 22.670928984880447,
+          "model_to_host": 22.298005177173764,
+          "sampler": 0.3698388682678342
+        }
+      ],
+      "images_s": 0.7156051010978389
+    },
+    {
+      "env": {
+        "torch": "2.7.1+cu126",
+        "cuda": "12.6",
+        "device": "NVIDIA GeForce RTX 4090",
+        "source": {
+          "commit": "2ad36b97e64cb93862937bd21fcc9568d989561f",
+          "verified_source_files": 157,
+          "notebook_sha256": "f55d410adc3b38105fc1400d204c8059931b7c9cf6c6d3fcf984ab28bd78e503",
+          "core_changes": []
+        }
+      },
+      "sha256": "315e2166d2adb94821f7a1f3d32213bb19f29da2fee1bdd898b2599e60d3ca1b",
+      "ds": "cifar10",
+      "impl": "torch",
+      "variant": "causal-linear",
+      "action": "gen",
+      "rep": 1,
+      "batch": 1,
+      "length": 3071,
+      "warm": {
+        "seconds": 24.89955986989662,
+        "model_to_host": 24.526408425997943,
+        "sampler": 0.37029931554570794
+      },
+      "trials": [
+        {
+          "seconds": 23.686094703152776,
+          "model_to_host": 23.32756857573986,
+          "sampler": 0.35551823815330863
+        },
+        {
+          "seconds": 22.8422261942178,
+          "model_to_host": 22.495738090015948,
+          "sampler": 0.3437202572822571
+        },
+        {
+          "seconds": 23.766611348837614,
+          "model_to_host": 23.410053437110037,
+          "sampler": 0.35370308766141534
+        }
+      ],
+      "images_s": 0.042218863537132334
+    },
+    {
+      "env": {
+        "torch": "2.7.1+cu126",
+        "cuda": "12.6",
+        "device": "NVIDIA GeForce RTX 4090",
+        "source": {
+          "commit": "2ad36b97e64cb93862937bd21fcc9568d989561f",
+          "verified_source_files": 157,
+          "notebook_sha256": "f55d410adc3b38105fc1400d204c8059931b7c9cf6c6d3fcf984ab28bd78e503",
+          "core_changes": []
+        }
+      },
+      "sha256": "315e2166d2adb94821f7a1f3d32213bb19f29da2fee1bdd898b2599e60d3ca1b",
+      "ds": "cifar10",
+      "impl": "torch",
+      "variant": "causal-linear",
+      "action": "gen",
+      "rep": 16,
+      "batch": 16,
+      "length": 3071,
+      "warm": {
+        "seconds": 26.119102247990668,
+        "model_to_host": 25.723138188011944,
+        "sampler": 0.3929992951452732
+      },
+      "trials": [
+        {
+          "seconds": 24.92479721782729,
+          "model_to_host": 24.54174735583365,
+          "sampler": 0.3805090459063649
+        },
+        {
+          "seconds": 24.92400501901284,
+          "model_to_host": 24.54367397306487,
+          "sampler": 0.37775503750890493
+        },
+        {
+          "seconds": 25.252906372770667,
+          "model_to_host": 24.865693675819784,
+          "sampler": 0.38438562396913767
+        }
+      ],
+      "images_s": 0.641930999886174
+    },
+    {
+      "env": {
+        "torch": "2.7.1+cu126",
+        "cuda": "12.6",
+        "device": "NVIDIA GeForce RTX 4090",
+        "source": {
+          "commit": "2ad36b97e64cb93862937bd21fcc9568d989561f",
+          "verified_source_files": 157,
+          "notebook_sha256": "f55d410adc3b38105fc1400d204c8059931b7c9cf6c6d3fcf984ab28bd78e503",
+          "core_changes": []
+        }
+      },
+      "sha256": "80a1e432884ccf4ad978cca42a6067435bde4a6ddf032e20cc742ad317e1476a",
+      "ds": "mnist",
+      "impl": "torch",
+      "variant": "full",
+      "action": "gen",
+      "rep": 1,
+      "batch": 1,
+      "length": 783,
+      "warm": {
+        "seconds": 2.8639623378403485,
+        "model_to_host": 2.7788659101352096,
+        "sampler": 0.08439626172184944
+      },
+      "trials": [
+        {
+          "seconds": 2.845039858017117,
+          "model_to_host": 2.7608772423118353,
+          "sampler": 0.0835232469253242
+        },
+        {
+          "seconds": 2.840775653719902,
+          "model_to_host": 2.7576774028129876,
+          "sampler": 0.08245052630081773
+        },
+        {
+          "seconds": 2.9065018906258047,
+          "model_to_host": 2.820673568174243,
+          "sampler": 0.08517112396657467
+        }
+      ],
+      "images_s": 0.3514889245512931
+    },
+    {
+      "env": {
+        "torch": "2.7.1+cu126",
+        "cuda": "12.6",
+        "device": "NVIDIA GeForce RTX 4090",
+        "source": {
+          "commit": "2ad36b97e64cb93862937bd21fcc9568d989561f",
+          "verified_source_files": 157,
+          "notebook_sha256": "f55d410adc3b38105fc1400d204c8059931b7c9cf6c6d3fcf984ab28bd78e503",
+          "core_changes": []
+        }
+      },
+      "sha256": "80a1e432884ccf4ad978cca42a6067435bde4a6ddf032e20cc742ad317e1476a",
+      "ds": "mnist",
+      "impl": "torch",
+      "variant": "full",
+      "action": "gen",
+      "rep": 10,
+      "batch": 10,
+      "length": 783,
+      "warm": {
+        "seconds": 3.095972767099738,
+        "model_to_host": 3.0085512190125883,
+        "sampler": 0.08670973032712936
+      },
+      "trials": [
+        {
+          "seconds": 2.955992128700018,
+          "model_to_host": 2.867391172796488,
+          "sampler": 0.08785529248416424
+        },
+        {
+          "seconds": 2.882104368880391,
+          "model_to_host": 2.7964670723304152,
+          "sampler": 0.08495615748688579
+        },
+        {
+          "seconds": 2.8158702459186316,
+          "model_to_host": 2.731821688823402,
+          "sampler": 0.08336385013535619
+        }
+      ],
+      "images_s": 3.4696869787143387
+    },
+    {
+      "env": {
+        "torch": "2.7.1+cu126",
+        "cuda": "12.6",
+        "device": "NVIDIA GeForce RTX 4090",
+        "source": {
+          "commit": "2ad36b97e64cb93862937bd21fcc9568d989561f",
+          "verified_source_files": 157,
+          "notebook_sha256": "f55d410adc3b38105fc1400d204c8059931b7c9cf6c6d3fcf984ab28bd78e503",
+          "core_changes": []
+        }
+      },
+      "sha256": "80a1e432884ccf4ad978cca42a6067435bde4a6ddf032e20cc742ad317e1476a",
+      "ds": "mnist",
+      "impl": "torch",
+      "variant": "full",
+      "action": "gen",
+      "rep": 128,
+      "batch": 128,
+      "length": 783,
+      "warm": {
+        "seconds": 4.2874137670733035,
+        "model_to_host": 4.157863766420633,
+        "sampler": 0.12876230385154486
+      },
+      "trials": [
+        {
+          "seconds": 3.4343058429658413,
+          "model_to_host": 3.316875973250717,
+          "sampler": 0.11669825203716755
+        },
+        {
+          "seconds": 3.3549031699076295,
+          "model_to_host": 3.2414232990704477,
+          "sampler": 0.11274148197844625
+        },
+        {
+          "seconds": 3.385645916685462,
+          "model_to_host": 3.2651154352352023,
+          "sampler": 0.1197731769643724
+        }
+      ],
+      "images_s": 37.80667061761486
+    },
+    {
+      "env": {
+        "torch": "2.7.1+cu126",
+        "cuda": "12.6",
+        "device": "NVIDIA GeForce RTX 4090",
+        "source": {
+          "commit": "2ad36b97e64cb93862937bd21fcc9568d989561f",
+          "verified_source_files": 157,
+          "notebook_sha256": "f55d410adc3b38105fc1400d204c8059931b7c9cf6c6d3fcf984ab28bd78e503",
+          "core_changes": []
+        }
+      },
+      "sha256": "7346141813460ac2c75890ffd80caa49eacb579454b7995e829ed6e0d8d217a7",
+      "ds": "mnist",
+      "impl": "torch",
+      "variant": "causal-linear",
+      "action": "gen",
+      "rep": 1,
+      "batch": 1,
+      "length": 783,
+      "warm": {
+        "seconds": 3.291786342859268,
+        "model_to_host": 3.2014230266213417,
+        "sampler": 0.08968774555251002
+      },
+      "trials": [
+        {
+          "seconds": 3.4483383847400546,
+          "model_to_host": 3.3549061198718846,
+          "sampler": 0.0927312602289021
+        },
+        {
+          "seconds": 3.489859526976943,
+          "model_to_host": 3.395490064751357,
+          "sampler": 0.0936737684533
+        },
+        {
+          "seconds": 3.3654893371276557,
+          "model_to_host": 3.273832187987864,
+          "sampler": 0.09096352523192763
+        }
+      ],
+      "images_s": 0.28999474193869834
+    },
+    {
+      "env": {
+        "torch": "2.7.1+cu126",
+        "cuda": "12.6",
+        "device": "NVIDIA GeForce RTX 4090",
+        "source": {
+          "commit": "2ad36b97e64cb93862937bd21fcc9568d989561f",
+          "verified_source_files": 157,
+          "notebook_sha256": "f55d410adc3b38105fc1400d204c8059931b7c9cf6c6d3fcf984ab28bd78e503",
+          "core_changes": []
+        }
+      },
+      "sha256": "7346141813460ac2c75890ffd80caa49eacb579454b7995e829ed6e0d8d217a7",
+      "ds": "mnist",
+      "impl": "torch",
+      "variant": "causal-linear",
+      "action": "gen",
+      "rep": 10,
+      "batch": 10,
+      "length": 783,
+      "warm": {
+        "seconds": 3.6465815771371126,
+        "model_to_host": 3.5509996409527957,
+        "sampler": 0.0948108583688736
+      },
+      "trials": [
+        {
+          "seconds": 3.3812980498187244,
+          "model_to_host": 3.2877969574183226,
+          "sampler": 0.09278009785339236
+        },
+        {
+          "seconds": 3.392158539965749,
+          "model_to_host": 3.298321271315217,
+          "sampler": 0.09309807699173689
+        },
+        {
+          "seconds": 3.4337957529351115,
+          "model_to_host": 3.3387658316642046,
+          "sampler": 0.09430456813424826
+        }
+      ],
+      "images_s": 2.94797542101348
+    },
+    {
+      "env": {
+        "torch": "2.7.1+cu126",
+        "cuda": "12.6",
+        "device": "NVIDIA GeForce RTX 4090",
+        "source": {
+          "commit": "2ad36b97e64cb93862937bd21fcc9568d989561f",
+          "verified_source_files": 157,
+          "notebook_sha256": "f55d410adc3b38105fc1400d204c8059931b7c9cf6c6d3fcf984ab28bd78e503",
+          "core_changes": []
+        }
+      },
+      "sha256": "7346141813460ac2c75890ffd80caa49eacb579454b7995e829ed6e0d8d217a7",
+      "ds": "mnist",
+      "impl": "torch",
+      "variant": "causal-linear",
+      "action": "gen",
+      "rep": 128,
+      "batch": 128,
+      "length": 783,
+      "warm": {
+        "seconds": 3.8958538938313723,
+        "model_to_host": 3.7655996452085674,
+        "sampler": 0.12942518526688218
+      },
+      "trials": [
+        {
+          "seconds": 3.6048680976964533,
+          "model_to_host": 3.475597914773971,
+          "sampler": 0.1284938072785735
+        },
+        {
+          "seconds": 3.3327650940045714,
+          "model_to_host": 3.213609040249139,
+          "sampler": 0.11840493837371469
+        },
+        {
+          "seconds": 3.325768216047436,
+          "model_to_host": 3.2073064376600087,
+          "sampler": 0.117739780806005
+        }
+      ],
+      "images_s": 38.406547233185954
+    }
+  ]
+}

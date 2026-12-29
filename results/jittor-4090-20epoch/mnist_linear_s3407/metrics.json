@@ -1,0 +1,307 @@
+{
+  "environment": {
+    "device": "cuda",
+    "dtype": "float32",
+    "jittor": "1.3.11.0",
+    "python": "3.12.11",
+    "cpu": "Intel(R) Xeon(R) Platinum 8352V CPU @ 2.10GHz",
+    "os": "Linux",
+    "omp_threads": "2",
+    "use_mkl": "0"
+  },
+  "config": {
+    "attention_type": "causal-linear",
+    "sequence_length": 783,
+    "n_layers": 8
+  },
+  "dataset": "mnist",
+  "train_images": 60000,
+  "test_images": 10000,
+  "batch": 10,
+  "length": 783,
+  "seed": 3407,
+  "lr": 0.0001,
+  "device": "cuda",
+  "history": [
+    {
+      "epoch": 1,
+      "steps": 6000,
+      "train": {
+        "images": 60000,
+        "targets": 46980000,
+        "bpd": 1.4578512166126074
+      },
+      "test": {
+        "images": 10000,
+        "targets": 7830000,
+        "bpd": 1.2144408926421706
+      }
+    },
+    {
+      "epoch": 2,
+      "steps": 12000,
+      "train": {
+        "images": 60000,
+        "targets": 46980000,
+        "bpd": 1.191214590941991
+      },
+      "test": {
+        "images": 10000,
+        "targets": 7830000,
+        "bpd": 1.0812416283619046
+      }
+    },
+    {
+      "epoch": 3,
+      "steps": 18000,
+      "train": {
+        "images": 60000,
+        "targets": 46980000,
+        "bpd": 1.0999807710483542
+      },
+      "test": {
+        "images": 10000,
+        "targets": 7830000,
+        "bpd": 1.043297741036984
+      }
+    },
+    {
+      "epoch": 4,
+      "steps": 24000,
+      "train": {
+        "images": 60000,
+        "targets": 46980000,
+        "bpd": 1.0842800304622506
+      },
+      "test": {
+        "images": 10000,
+        "targets": 7830000,
+        "bpd": 1.0754761140491442
+      }
+    },
+    {
+      "epoch": 5,
+      "steps": 30000,
+      "train": {
+        "images": 60000,
+        "targets": 46980000,
+        "bpd": 1.0614972401875238
+      },
+      "test": {
+        "images": 10000,
+        "targets": 7830000,
+        "bpd": 1.0197266490199706
+      }
+    },
+    {
+      "epoch": 6,
+      "steps": 36000,
+      "train": {
+        "images": 60000,
+        "targets": 46980000,
+        "bpd": 1.028442044422
+      },
+      "test": {
+        "images": 10000,
+        "targets": 7830000,
+        "bpd": 0.980558298707511
+      }
+    },
+    {
+      "epoch": 7,
+      "steps": 42000,
+      "train": {
+        "images": 60000,
+        "targets": 46980000,
+        "bpd": 1.002765430165284
+      },
+      "test": {
+        "images": 10000,
+        "targets": 7830000,
+        "bpd": 0.9668508687613744
+      }
+    },
+    {
+      "epoch": 8,
+      "steps": 48000,
+      "train": {
+        "images": 60000,
+        "targets": 46980000,
+        "bpd": 0.9882545301373344
+      },
+      "test": {
+        "images": 10000,
+        "targets": 7830000,
+        "bpd": 0.9521749377789608
+      }
+    },
+    {
+      "epoch": 9,
+      "steps": 54000,
+      "train": {
+        "images": 60000,
+        "targets": 46980000,
+        "bpd": 0.9965877584050008
+      },
+      "test": {
+        "images": 10000,
+        "targets": 7830000,
+        "bpd": 0.9482033028665763
+      }
+    },
+    {
+      "epoch": 10,
+      "steps": 60000,
+      "train": {
+        "images": 60000,
+        "targets": 46980000,
+        "bpd": 0.9959576197264923
+      },
+      "test": {
+        "images": 10000,
+        "targets": 7830000,
+        "bpd": 0.9446727234817222
+      }
+    },
+    {
+      "epoch": 11,
+      "steps": 66000,
+      "train": {
+        "images": 60000,
+        "targets": 46980000,
+        "bpd": 0.9981149305572375
+      },
+      "test": {
+        "images": 10000,
+        "targets": 7830000,
+        "bpd": 1.24686412681341
+      }
+    },
+    {
+      "epoch": 12,
+      "steps": 72000,
+      "train": {
+        "images": 60000,
+        "targets": 46980000,
+        "bpd": 0.9688323990125481
+      },
+      "test": {
+        "images": 10000,
+        "targets": 7830000,
+        "bpd": 0.9925631675263352
+      }
+    },
+    {
+      "epoch": 13,
+      "steps": 78000,
+      "train": {
+        "images": 60000,
+        "targets": 46980000,
+        "bpd": 0.994771554753634
+      },
+      "test": {
+        "images": 10000,
+        "targets": 7830000,
+        "bpd": 0.9496028407530404
+      }
+    },
+    {
+      "epoch": 14,
+      "steps": 84000,
+      "train": {
+        "images": 60000,
+        "targets": 46980000,
+        "bpd": 0.9774940995749987
+      },
+      "test": {
+        "images": 10000,
+        "targets": 7830000,
+        "bpd": 0.9268630864709609
+      }
+    },
+    {
+      "epoch": 15,
+      "steps": 90000,
+      "train": {
+        "images": 60000,
+        "targets": 46980000,
+        "bpd": 0.9668237070110438
+      },
+      "test": {
+        "images": 10000,
+        "targets": 7830000,
+        "bpd": 1.025433746544656
+      }
+    },
+    {
+      "epoch": 16,
+      "steps": 96000,
+      "train": {
+        "images": 60000,
+        "targets": 46980000,
+        "bpd": 0.9647248086401434
+      },
+      "test": {
+        "images": 10000,
+        "targets": 7830000,
+        "bpd": 0.9241055388757843
+      }
+    },
+    {
+      "epoch": 17,
+      "steps": 102000,
+      "train": {
+        "images": 60000,
+        "targets": 46980000,
+        "bpd": 0.9740546198015995
+      },
+      "test": {
+        "images": 10000,
+        "targets": 7830000,
+        "bpd": 0.9164149336219076
+      }
+    },
+    {
+      "epoch": 18,
+      "steps": 108000,
+      "train": {
+        "images": 60000,
+        "targets": 46980000,
+        "bpd": 0.960480114321908
+      },
+      "test": {
+        "images": 10000,
+        "targets": 7830000,
+        "bpd": 0.9118129451028626
+      }
+    },
+    {
+      "epoch": 19,
+      "steps": 114000,
+      "train": {
+        "images": 60000,
+        "targets": 46980000,
+        "bpd": 0.9593447021881638
+      },
+      "test": {
+        "images": 10000,
+        "targets": 7830000,
+        "bpd": 0.911916721756159
+      }
+    },
+    {
+      "epoch": 20,
+      "steps": 120000,
+      "train": {
+        "images": 60000,
+        "targets": 46980000,
+        "bpd": 0.9363215304939541
+      },
+      "test": {
+        "images": 10000,
+        "targets": 7830000,
+        "bpd": 0.9009387686978949
+      }
+    }
+  ]
+}

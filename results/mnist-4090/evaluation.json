@@ -1,0 +1,90 @@
+{
+  "environment": {
+    "device": "cuda",
+    "dtype": "float32",
+    "jittor": "1.3.11.0",
+    "python": "3.12.11",
+    "cpu": "Intel(R) Xeon(R) Platinum 8352V CPU @ 2.10GHz",
+    "os": "Linux",
+    "omp_threads": "2",
+    "use_mkl": "0"
+  },
+  "runs": [
+    {
+      "epoch": 20,
+      "run": "mnist_full_s1229",
+      "checkpoint_sha256": "80a1e432884ccf4ad978cca42a6067435bde4a6ddf032e20cc742ad317e1476a",
+      "batch": 10,
+      "images": 10000,
+      "targets": 7830000,
+      "bpd": 0.9211145479568242
+    },
+    {
+      "epoch": 20,
+      "run": "mnist_linear_s1229",
+      "checkpoint_sha256": "7346141813460ac2c75890ffd80caa49eacb579454b7995e829ed6e0d8d217a7",
+      "batch": 10,
+      "images": 10000,
+      "targets": 7830000,
+      "bpd": 0.9412428990667109
+    },
+    {
+      "epoch": 20,
+      "run": "mnist_full_s3407",
+      "checkpoint_sha256": "795887a88d776483fecf7e9c4f517a5dc02d5c9a8f517e3236edfec705c66a74",
+      "batch": 10,
+      "images": 10000,
+      "targets": 7830000,
+      "bpd": 0.8851041620422
+    },
+    {
+      "epoch": 20,
+      "run": "mnist_linear_s3407",
+      "checkpoint_sha256": "fbcefb95dadf3a07114bd9963ea9df3b2e8df7ed0ebb159eae9e6030e5bc51d9",
+      "batch": 10,
+      "images": 10000,
+      "targets": 7830000,
+      "bpd": 0.900941101369386
+    },
+    {
+      "epoch": 50,
+      "run": "mnist_full_s1229",
+      "checkpoint_sha256": "a8a540e6c3a311ec87615f636b2dad52d6edd5936a050c3b00b84810666b1fec",
+      "weights_sha256": "f77b0baa927a74213a9e4e830ab14eeebb60279d9079b15abd0598007cd68a9b",
+      "batch": 10,
+      "images": 10000,
+      "targets": 7830000,
+      "bpd": 0.8642177210593222
+    },
+    {
+      "epoch": 50,
+      "run": "mnist_full_s3407",
+      "checkpoint_sha256": "63e4a377105e5979bfb8cd2515c650b32f9eb84986b9af60158359fdde5e7f0f",
+      "weights_sha256": "67fb16420c1a680f7d2f0400bd58a2df162492a33987a4a00b56bd6805f6612d",
+      "batch": 10,
+      "images": 10000,
+      "targets": 7830000,
+      "bpd": 0.8329980628051855
+    },
+    {
+      "epoch": 50,
+      "run": "mnist_linear_s1229",
+      "checkpoint_sha256": "53898057b3e97f7d3d18b866c82988c8aec5ec130647241ca4a09822b07d6f40",
+      "weights_sha256": "847cd3a989e09cd2c60c1044849249bb5a534ace91367a178e496962fcd6540c",
+      "batch": 10,
+      "images": 10000,
+      "targets": 7830000,
+      "bpd": 0.9073163148651536
+    },
+    {
+      "epoch": 50,
+      "run": "mnist_linear_s3407",
+      "checkpoint_sha256": "43e773e4c402b701523f856bf138b8579f5d66e3a1caa254267da205523b85a9",
+      "weights_sha256": "9d15c1652dbb94534b3580d4e5b0323db708c1bb8d2f532cbd6ffaada11c16ea",
+      "batch": 10,
+      "images": 10000,
+      "targets": 7830000,
+      "bpd": 0.8572966634747063
+    }
+  ]
+}
