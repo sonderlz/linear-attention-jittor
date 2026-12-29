@@ -49,6 +49,8 @@ def main(args):
     if args.tiny:
         config.update(d_model=32, n_heads=2, d_query=16, n_layers=1,
                       dropout=0., attention_dropout=0.)
+    if args.kernel != "original":
+        config["kernel"] = args.kernel
     model = Generator(**config)
     opt = RAdam(model, lr=args.lr)
     spec = dict(config=config, dataset=args.dataset, train_images=len(train), test_images=len(test),
@@ -85,6 +87,7 @@ if __name__ == "__main__":
     p.add_argument("--dataset", choices=["mnist", "cifar10"], required=True)
     p.add_argument("--data", required=True, type=Path)
     p.add_argument("--attention", choices=["full", "causal-linear"], required=True)
+    p.add_argument("--kernel", choices=["original", "stream", "tile128", "tile512"], default="original")
     p.add_argument("--run-dir", required=True, type=Path)
     p.add_argument("--device", choices=["cpu", "cuda"], default="cpu")
     p.add_argument("--batch", type=int, default=2)
@@ -97,6 +100,8 @@ if __name__ == "__main__":
     p.add_argument("--tiny", action="store_true", help="One layer, width 32, dropout off")
     p.add_argument("--resume", action="store_true")
     args = p.parse_args()
+    if args.kernel != "original" and (args.device != "cuda" or args.attention != "causal-linear" or args.tiny):
+        p.error("Custom kernels require --device cuda --attention causal-linear without --tiny")
     if min(args.batch, args.epochs) < 1 or not (0 < args.lr < float("inf")) or args.targets == 0:
         p.error("Batch, epochs, learning rate and targets must be positive")
     main(args)

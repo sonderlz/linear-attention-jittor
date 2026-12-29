@@ -1,0 +1,552 @@
+[
+  {
+    "kind": "causal-linear",
+    "length": 512,
+    "batch": 16,
+    "heads": 8,
+    "dim": 32,
+    "seed": 1229,
+    "status": "ok",
+    "environment": {
+      "device": "cuda",
+      "dtype": "float32",
+      "jittor": "1.3.11.0",
+      "python": "3.12.11",
+      "cpu": "Intel(R) Xeon(R) Platinum 8352V CPU @ 2.10GHz",
+      "os": "Linux",
+      "omp_threads": "2",
+      "use_mkl": "0"
+    },
+    "first_ms": 4330.922347027808,
+    "warmup_ms": [
+      9.943302255123854,
+      9.891584049910307,
+      9.860184043645859
+    ],
+    "trials_ms": [
+      9.830169845372438,
+      9.875587187707424,
+      9.867431130260229,
+      9.824553038924932,
+      9.853800758719444,
+      9.895510971546173,
+      9.867290034890175,
+      9.838981088250875,
+      9.80547210201621,
+      9.835861623287201
+    ],
+    "ms_per_sequence": 0.6153994327178225,
+    "peak_var_bytes": 1783103488,
+    "peak_var_mib_per_sequence": 106.28125
+  },
+  {
+    "kind": "full",
+    "length": 512,
+    "batch": 16,
+    "heads": 8,
+    "dim": 32,
+    "seed": 1229,
+    "status": "ok",
+    "environment": {
+      "device": "cuda",
+      "dtype": "float32",
+      "jittor": "1.3.11.0",
+      "python": "3.12.11",
+      "cpu": "Intel(R) Xeon(R) Platinum 8352V CPU @ 2.10GHz",
+      "os": "Linux",
+      "omp_threads": "2",
+      "use_mkl": "0"
+    },
+    "first_ms": 5327.84436410293,
+    "warmup_ms": [
+      3.0279108323156834,
+      2.9542269185185432,
+      2.973254770040512
+    ],
+    "trials_ms": [
+      2.9487330466508865,
+      2.912858035415411,
+      2.9846136458218098,
+      2.9732221737504005,
+      2.9155220836400986,
+      2.873023971915245,
+      2.8624883852899075,
+      2.8705550357699394,
+      2.830246929079294,
+      2.838253043591976
+    ],
+    "ms_per_sequence": 0.180808812729083,
+    "peak_var_bytes": 486801408,
+    "peak_var_mib_per_sequence": 29.015625
+  },
+  {
+    "kind": "causal-linear",
+    "length": 1024,
+    "batch": 8,
+    "heads": 8,
+    "dim": 32,
+    "seed": 1229,
+    "status": "ok",
+    "environment": {
+      "device": "cuda",
+      "dtype": "float32",
+      "jittor": "1.3.11.0",
+      "python": "3.12.11",
+      "cpu": "Intel(R) Xeon(R) Platinum 8352V CPU @ 2.10GHz",
+      "os": "Linux",
+      "omp_threads": "2",
+      "use_mkl": "0"
+    },
+    "first_ms": 100.5668481811881,
+    "warmup_ms": [
+      9.373131208121777,
+      9.326050989329815,
+      9.334176778793335
+    ],
+    "trials_ms": [
+      9.353211149573326,
+      9.351781103760004,
+      9.341215714812279,
+      9.337367955595255,
+      9.302683174610138,
+      9.316518902778625,
+      9.321243036538363,
+      9.306220803409815,
+      9.286743123084307,
+      9.298672899603844
+    ],
+    "ms_per_sequence": 1.1648601212073117,
+    "peak_var_bytes": 1783103488,
+    "peak_var_mib_per_sequence": 212.5625
+  },
+  {
+    "kind": "full",
+    "length": 1024,
+    "batch": 8,
+    "heads": 8,
+    "dim": 32,
+    "seed": 1229,
+    "status": "ok",
+    "environment": {
+      "device": "cuda",
+      "dtype": "float32",
+      "jittor": "1.3.11.0",
+      "python": "3.12.11",
+      "cpu": "Intel(R) Xeon(R) Platinum 8352V CPU @ 2.10GHz",
+      "os": "Linux",
+      "omp_threads": "2",
+      "use_mkl": "0"
+    },
+    "first_ms": 6327.67269294709,
+    "warmup_ms": [
+      5.222127307206392,
+      5.143021233379841,
+      5.12729212641716
+    ],
+    "trials_ms": [
+      5.103207193315029,
+      5.103031173348427,
+      5.093677900731564,
+      5.117827095091343,
+      5.1030609756708145,
+      5.095027852803469,
+      5.095981061458588,
+      5.082947202026844,
+      5.121112335473299,
+      5.103704985231161
+    ],
+    "ms_per_sequence": 0.6378807593137026,
+    "peak_var_bytes": 890241024,
+    "peak_var_mib_per_sequence": 106.125
+  },
+  {
+    "kind": "causal-linear",
+    "length": 2048,
+    "batch": 4,
+    "heads": 8,
+    "dim": 32,
+    "seed": 1229,
+    "status": "ok",
+    "environment": {
+      "device": "cuda",
+      "dtype": "float32",
+      "jittor": "1.3.11.0",
+      "python": "3.12.11",
+      "cpu": "Intel(R) Xeon(R) Platinum 8352V CPU @ 2.10GHz",
+      "os": "Linux",
+      "omp_threads": "2",
+      "use_mkl": "0"
+    },
+    "first_ms": 99.68924382701516,
+    "warmup_ms": [
+      9.207662660628557,
+      9.190938901156187,
+      9.310449007898569
+    ],
+    "trials_ms": [
+      9.203733876347542,
+      9.144979994744062,
+      9.11774905398488,
+      9.14756441488862,
+      9.091441053897142,
+      9.10758413374424,
+      9.095142129808664,
+      9.113159030675888,
+      9.089034982025623,
+      9.098852053284645
+    ],
+    "ms_per_sequence": 2.277592895552516,
+    "peak_var_bytes": 1783103488,
+    "peak_var_mib_per_sequence": 425.125
+  },
+  {
+    "kind": "full",
+    "length": 2048,
+    "batch": 4,
+    "heads": 8,
+    "dim": 32,
+    "seed": 1229,
+    "status": "ok",
+    "environment": {
+      "device": "cuda",
+      "dtype": "float32",
+      "jittor": "1.3.11.0",
+      "python": "3.12.11",
+      "cpu": "Intel(R) Xeon(R) Platinum 8352V CPU @ 2.10GHz",
+      "os": "Linux",
+      "omp_threads": "2",
+      "use_mkl": "0"
+    },
+    "first_ms": 6332.565099000931,
+    "warmup_ms": [
+      9.83420480042696,
+      9.792943019419909,
+      9.734596125781536
+    ],
+    "trials_ms": [
+      9.74219897761941,
+      9.858354926109314,
+      9.839694015681744,
+      9.853974916040897,
+      9.783783927559853,
+      9.73776774480939,
+      9.661294985562563,
+      9.678847156465054,
+      9.644558187574148,
+      9.627087973058224
+    ],
+    "ms_per_sequence": 2.4349958403036,
+    "peak_var_bytes": 1698693120,
+    "peak_var_mib_per_sequence": 405.0
+  },
+  {
+    "kind": "causal-linear",
+    "length": 4096,
+    "batch": 2,
+    "heads": 8,
+    "dim": 32,
+    "seed": 1229,
+    "status": "ok",
+    "environment": {
+      "device": "cuda",
+      "dtype": "float32",
+      "jittor": "1.3.11.0",
+      "python": "3.12.11",
+      "cpu": "Intel(R) Xeon(R) Platinum 8352V CPU @ 2.10GHz",
+      "os": "Linux",
+      "omp_threads": "2",
+      "use_mkl": "0"
+    },
+    "first_ms": 100.06622411310673,
+    "warmup_ms": [
+      9.293058887124062,
+      9.189731907099485,
+      9.189255069941282
+    ],
+    "trials_ms": [
+      9.157652966678143,
+      9.221998043358326,
+      9.212315082550049,
+      9.149984922260046,
+      9.176603984087706,
+      9.262141771614552,
+      9.177150670439005,
+      9.17377695441246,
+      9.190525859594345,
+      9.151674807071686
+    ],
+    "ms_per_sequence": 4.588438663631678,
+    "peak_var_bytes": 1783103488,
+    "peak_var_mib_per_sequence": 850.25
+  },
+  {
+    "kind": "full",
+    "length": 4096,
+    "batch": 2,
+    "heads": 8,
+    "dim": 32,
+    "seed": 1229,
+    "status": "ok",
+    "environment": {
+      "device": "cuda",
+      "dtype": "float32",
+      "jittor": "1.3.11.0",
+      "python": "3.12.11",
+      "cpu": "Intel(R) Xeon(R) Platinum 8352V CPU @ 2.10GHz",
+      "os": "Linux",
+      "omp_threads": "2",
+      "use_mkl": "0"
+    },
+    "first_ms": 5341.707198880613,
+    "warmup_ms": [
+      19.085602834820747,
+      19.032418727874756,
+      18.982253037393093
+    ],
+    "trials_ms": [
+      19.104784820228815,
+      19.12180194631219,
+      19.01852572336793,
+      18.98548472672701,
+      19.089733250439167,
+      19.133830908685923,
+      19.064928870648146,
+      18.978657200932503,
+      18.932130187749863,
+      19.115423783659935
+    ],
+    "ms_per_sequence": 9.538665530271828,
+    "peak_var_bytes": 3321888768,
+    "peak_var_mib_per_sequence": 1584.0
+  },
+  {
+    "kind": "causal-linear",
+    "length": 8192,
+    "batch": 1,
+    "heads": 8,
+    "dim": 32,
+    "seed": 1229,
+    "status": "ok",
+    "environment": {
+      "device": "cuda",
+      "dtype": "float32",
+      "jittor": "1.3.11.0",
+      "python": "3.12.11",
+      "cpu": "Intel(R) Xeon(R) Platinum 8352V CPU @ 2.10GHz",
+      "os": "Linux",
+      "omp_threads": "2",
+      "use_mkl": "0"
+    },
+    "first_ms": 99.59875606000423,
+    "warmup_ms": [
+      9.218163788318634,
+      9.159471839666367,
+      9.127778932452202
+    ],
+    "trials_ms": [
+      9.223811328411102,
+      9.181412402540445,
+      9.164609014987946,
+      9.162766858935356,
+      9.172470308840275,
+      9.125187061727047,
+      9.151418693363667,
+      9.243913926184177,
+      9.327997919172049,
+      9.185562375932932
+    ],
+    "ms_per_sequence": 9.17694135569036,
+    "peak_var_bytes": 1783103488,
+    "peak_var_mib_per_sequence": 1700.5
+  },
+  {
+    "kind": "full",
+    "length": 8192,
+    "batch": 1,
+    "heads": 8,
+    "dim": 32,
+    "seed": 1229,
+    "status": "ok",
+    "environment": {
+      "device": "cuda",
+      "dtype": "float32",
+      "jittor": "1.3.11.0",
+      "python": "3.12.11",
+      "cpu": "Intel(R) Xeon(R) Platinum 8352V CPU @ 2.10GHz",
+      "os": "Linux",
+      "omp_threads": "2",
+      "use_mkl": "0"
+    },
+    "first_ms": 6358.920571859926,
+    "warmup_ms": [
+      37.66943700611591,
+      37.62775985524058,
+      37.6061350107193
+    ],
+    "trials_ms": [
+      37.55918005481362,
+      37.59461222216487,
+      37.59156679734588,
+      37.54636412486434,
+      37.560617085546255,
+      37.56333235651255,
+      37.56518103182316,
+      37.56740130484104,
+      37.563861813396215,
+      37.57571196183562
+    ],
+    "ms_per_sequence": 37.56452142260969,
+    "peak_var_bytes": 6593445888,
+    "peak_var_mib_per_sequence": 6288.0
+  },
+  {
+    "kind": "causal-linear",
+    "length": 16384,
+    "batch": 1,
+    "heads": 8,
+    "dim": 32,
+    "seed": 1229,
+    "status": "ok",
+    "environment": {
+      "device": "cuda",
+      "dtype": "float32",
+      "jittor": "1.3.11.0",
+      "python": "3.12.11",
+      "cpu": "Intel(R) Xeon(R) Platinum 8352V CPU @ 2.10GHz",
+      "os": "Linux",
+      "omp_threads": "2",
+      "use_mkl": "0"
+    },
+    "first_ms": 108.50615287199616,
+    "warmup_ms": [
+      17.83953933045268,
+      17.742573283612728,
+      17.784122843295336
+    ],
+    "trials_ms": [
+      17.755107954144478,
+      17.809825018048286,
+      17.793382052332163,
+      17.65723479911685,
+      17.727276775985956,
+      17.7716719917953,
+      17.833280842751265,
+      17.793262843042612,
+      17.688631080091,
+      17.723807133734226
+    ],
+    "ms_per_sequence": 17.76338997296989,
+    "peak_var_bytes": 3566206976,
+    "peak_var_mib_per_sequence": 3401.0
+  },
+  {
+    "kind": "full",
+    "length": 16384,
+    "batch": 1,
+    "heads": 8,
+    "dim": 32,
+    "seed": 1229,
+    "status": "oom",
+    "exit": 1
+  },
+  {
+    "kind": "causal-linear",
+    "length": 32768,
+    "batch": 1,
+    "heads": 8,
+    "dim": 32,
+    "seed": 1229,
+    "status": "ok",
+    "environment": {
+      "device": "cuda",
+      "dtype": "float32",
+      "jittor": "1.3.11.0",
+      "python": "3.12.11",
+      "cpu": "Intel(R) Xeon(R) Platinum 8352V CPU @ 2.10GHz",
+      "os": "Linux",
+      "omp_threads": "2",
+      "use_mkl": "0"
+    },
+    "first_ms": 126.218824647367,
+    "warmup_ms": [
+      34.52633274719119,
+      34.41026480868459,
+      34.41699827089906
+    ],
+    "trials_ms": [
+      34.47465179488063,
+      34.507371950894594,
+      34.475754015147686,
+      34.444116987288,
+      34.51291937381029,
+      34.44914426654577,
+      34.55004096031189,
+      34.51508283615112,
+      34.42445816472173,
+      34.455949906259775
+    ],
+    "ms_per_sequence": 34.47520290501416,
+    "peak_var_bytes": 7132413952,
+    "peak_var_mib_per_sequence": 6802.0
+  },
+  {
+    "kind": "full",
+    "length": 32768,
+    "batch": 1,
+    "heads": 8,
+    "dim": 32,
+    "seed": 1229,
+    "status": "score_exceeds_device",
+    "score_bytes": 34359738368
+  },
+  {
+    "kind": "causal-linear",
+    "length": 65536,
+    "batch": 1,
+    "heads": 8,
+    "dim": 32,
+    "seed": 1229,
+    "status": "ok",
+    "environment": {
+      "device": "cuda",
+      "dtype": "float32",
+      "jittor": "1.3.11.0",
+      "python": "3.12.11",
+      "cpu": "Intel(R) Xeon(R) Platinum 8352V CPU @ 2.10GHz",
+      "os": "Linux",
+      "omp_threads": "2",
+      "use_mkl": "0"
+    },
+    "first_ms": 157.49348420649767,
+    "warmup_ms": [
+      68.57496965676546,
+      67.23059201613069,
+      67.12855258956552
+    ],
+    "trials_ms": [
+      67.09972489625216,
+      67.21200607717037,
+      67.21864081919193,
+      67.1170731075108,
+      67.20222486183047,
+      67.02420208603144,
+      67.23605375736952,
+      67.1675163321197,
+      67.14333780109882,
+      67.24759982898831
+    ],
+    "ms_per_sequence": 67.18487059697509,
+    "peak_var_bytes": 14264827904,
+    "peak_var_mib_per_sequence": 13604.0
+  },
+  {
+    "kind": "full",
+    "length": 65536,
+    "batch": 1,
+    "heads": 8,
+    "dim": 32,
+    "seed": 1229,
+    "status": "score_exceeds_device",
+    "score_bytes": 137438953472
+  }
+]
